@@ -9,7 +9,7 @@ This example uses https://github.com/ariutta/svg-pan-zoom
 npm install --save svg-pan-zoom
 ```
 
-## Edit you page renderer
+## Edit your page renderer
 
 This is normally `blogs` or whatever page template your page will be rendered by. Edit the file and add the code to wrap svgs:
 
