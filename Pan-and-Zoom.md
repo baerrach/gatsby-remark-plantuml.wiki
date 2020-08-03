@@ -14,8 +14,10 @@ npm install --save svg-pan-zoom
 This is normally `blogs` or whatever page template your page will be rendered by. Edit the file and add the code to wrap svgs:
 
 ### Import svg pan and zoom component
+
 ```
 import svgPanZoom from 'svg-pan-zoom';
+```
 
 ### In the render function
 
